@@ -55,5 +55,5 @@ custom_fields:
   - 'On'
   - 'Off'
 name: Random Joke
-description: Fresh random jokes in English, German, or French, with an optional safe mode.
+description: Random jokes in three languages
 refresh_interval: 240
