@@ -1,0 +1,59 @@
+---
+strategy: polling
+no_screen_padding: 'no'
+dark_mode: 'no'
+static_data: ''
+polling_verb: get
+framework_version: 2.3.7
+serverless_language: ''
+polling_url: "https://v2.jokeapi.dev/joke/Any?lang={{ lang }}&blacklistFlags=racist,sexist{% if safe_mode == \"on\" %}&safe-mode{% endif %}\r\n"
+polling_headers: accept=application/json
+polling_body: ''
+id: 227561
+oauth_enabled: 'false'
+oauth_pkce_enabled: 'no'
+oauth_authorize_url: ''
+oauth_token_url: ''
+oauth_scopes: ''
+oauth_scope_separator: ''
+oauth_refresh_url: ''
+oauth_auth_params: ''
+oauth_token_headers: ''
+oauth_token_site: ''
+oauth_token_params: ''
+oauth_token_request_auth_method: ''
+oauth_body_format: ''
+oauth_token_response_metadata: ''
+oauth_authorization_method: ''
+oauth_refresh_params: ''
+oauth_token_field_name: ''
+oauth_expiry_field_name: ''
+oauth_expiry_strategy: ''
+oauth_fixed_expiry_ms: ''
+custom_fields:
+- keyname: author_bio
+  field_type: author_bio
+  name: About This Plugin
+  description: A random Joke. Available in English, German and French.
+  category: humor,entertainment
+  email_address: michael.kurath@gmail.com
+- keyname: lang
+  field_type: select
+  name: Language
+  description: Choose the joke language
+  default: en
+  options:
+  - English: en
+  - German: de
+  - French: fr
+- keyname: safe_mode
+  field_type: select
+  name: Safe mode
+  description: Enable safe mode if you are easily offended
+  default: 'On'
+  options:
+  - 'On'
+  - 'Off'
+name: Random Joke
+description:
+refresh_interval: 240
