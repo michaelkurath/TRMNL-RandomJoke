@@ -34,9 +34,10 @@ custom_fields:
 - keyname: author_bio
   field_type: author_bio
   name: About This Plugin
-  description: A random Joke. Available in English, German and French.
+  description: Random jokes in English, German and French. Source code and documentation are available on <a href="https://github.com/michaelkurath/TRMNL-RandomJoke" target="_blank" rel="noopener">GitHub</a>.
   category: humor,entertainment
   email_address: michael.kurath@gmail.com
+  learn_more_url: https://github.com/michaelkurath/TRMNL-RandomJoke
 - keyname: lang
   field_type: select
   name: Language
