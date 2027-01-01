@@ -6,7 +6,9 @@ static_data: ''
 polling_verb: get
 framework_version: 2.3.7
 serverless_language: ''
-polling_url: "https://v2.jokeapi.dev/joke/Any?lang={{ lang }}&blacklistFlags=racist,sexist{% if safe_mode == \"on\" %}&safe-mode{% endif %}\r\n"
+polling_url: >-
+  {%- assign joke_safety = safe_mode | default: 'on' | downcase | strip -%}
+  https://v2.jokeapi.dev/joke/Any?lang={{ lang | default: 'en' }}&blacklistFlags=racist,sexist{% unless joke_safety == 'off' %}&safe-mode{% endunless %}
 polling_headers: accept=application/json
 polling_body: ''
 id: 227561
@@ -50,11 +52,11 @@ custom_fields:
 - keyname: safe_mode
   field_type: select
   name: Safe mode
-  description: Enable safe mode if you are easily offended
-  default: 'On'
+  description: Request jokes marked safe by JokeAPI (recommended).
+  default: 'on'
   options:
-  - 'On'
-  - 'Off'
+  - 'On': 'on'
+  - 'Off': 'off'
 name: Random Joke
 description: Random jokes in three languages
 refresh_interval: 240
