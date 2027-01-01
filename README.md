@@ -8,7 +8,7 @@ A [TRMNL](https://trmnl.com) plugin that brings a fresh random joke to your ePap
 
 - Random jokes supplied by [JokeAPI](https://jokeapi.dev/)
 - English, German, and French language options
-- Optional safe mode
+- Safe mode enabled by default; only explicitly selecting Off disables it. Racist and sexist flags are always excluded.
 - Layouts for full screen, half horizontal, half vertical, and quadrant views
 - Automatic refresh every four hours
 
